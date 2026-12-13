@@ -9,7 +9,7 @@ under "Sources & gaps".
 | Hacker News | `hn.algolia.com/api/v1/search_by_date` | Top signals (last 48h, by points), queries: AI agent, LLM, Claude, MCP, OpenAI, coding agent |
 | GitHub Search | `api.github.com/search/repositories` | New repos by topic (`ai-agent`, `mcp`, `llm`), sorted by stars |
 | OpenAI Blog | `openai.com/news/rss.xml` | Model/product releases |
-| Google DeepMind Blog | `deepmind.google/blog/rss.xml` | Model/product releases (Anthropic publishes no public RSS feed — checked 2026-12-14) |
+| ~~Google DeepMind Blog~~ | `deepmind.google/blog/rss.xml` | **Not used:** works locally but blocked from GitHub Actions runners (returns HTML). Anthropic likewise publishes no public RSS feed (checked 2026-12-14) |
 | Hugging Face Blog | `huggingface.co/blog/feed.xml` | Models, papers, tools |
 | Simon Willison | `simonwillison.net/atom/everything/` | Builder-focused AI notes (keyword-filtered) |
 | The Decoder | `the-decoder.com/feed/` | AI news (keyword-filtered) |

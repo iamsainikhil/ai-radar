@@ -58,8 +58,9 @@ APP_WORDS = (
 
 RSS_FEEDS = [
     ("OpenAI Blog", "https://openai.com/news/rss.xml", True),
-    # Anthropic publishes no public RSS feed (checked 2026-12-14); DeepMind covers model news.
-    ("Google DeepMind Blog", "https://deepmind.google/blog/rss.xml", True),
+    # Anthropic publishes no public RSS feed (checked 2026-12-14).
+    # DeepMind's RSS works locally but is blocked from GitHub Actions
+    # runners (returns HTML, verified 2026-12-14), so it is not used.
     ("Hugging Face Blog", "https://huggingface.co/blog/feed.xml", True),
     ("Simon Willison", "https://simonwillison.net/atom/everything/", False),
     ("The Decoder", "https://the-decoder.com/feed/", False),

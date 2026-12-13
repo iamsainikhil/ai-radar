@@ -11,8 +11,8 @@ every day's entry is a real, deduped, source-linked digest.
   run is a safety net: if the morning run already committed, it does
   nothing. If the morning run failed, the evening run saves the streak.
 - **Free sources only, no API keys:** Hacker News, GitHub Search, RSS
-  blogs (OpenAI, Google DeepMind, Hugging Face, Simon Willison, The
-  Decoder, Ars Technica AI) and arXiv. See [sources.md](sources.md).
+  blogs (OpenAI, Hugging Face, Simon Willison, The Decoder, Ars
+  Technica AI) and arXiv. See [sources.md](sources.md).
 - **Deduped forever:** every URL/title ever used is recorded in
   `seen.json`, so nothing repeats.
 - **Stdlib-only collector:** [`scripts/daily.py`](scripts/daily.py) —
