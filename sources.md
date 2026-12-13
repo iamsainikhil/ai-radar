@@ -1,6 +1,6 @@
-# Sources
+# 🔍 Sources
 
-All free, no API keys. Each source is fetched independently — if one is
+All free, no API keys. Each source is fetched independently. If one is
 down, the run continues and the failure is noted in that day's digest
 under "Sources & gaps".
 
@@ -8,6 +8,9 @@ under "Sources & gaps".
 |---|---|---|
 | Hacker News | `hn.algolia.com/api/v1/search_by_date` | Top signals (last 48h, by points), queries: AI agent, LLM, Claude, MCP, OpenAI, coding agent |
 | GitHub Search | `api.github.com/search/repositories` | New repos by topic (`ai-agent`, `mcp`, `llm`), sorted by stars |
+| Awesome lists | GitHub Search: `in:name awesome`, stars > 200, pushed in last 30d | Maintained `awesome-*` lists (relevance filtered) |
+| Your starred repos | `api.github.com/users/iamsainikhil/starred` | Newly starred / recently updated repos, topic and language patterns |
+| Accounts you follow | `api.github.com/users/iamsainikhil/following` plus each account's repos | Newly followed accounts and their recent relevant pushes |
 | OpenAI Blog | `openai.com/news/rss.xml` | Model/product releases |
 | ~~Google DeepMind Blog~~ | `deepmind.google/blog/rss.xml` | **Not used:** works locally but blocked from GitHub Actions runners (returns HTML). Anthropic likewise publishes no public RSS feed (checked 2026-12-14) |
 | Hugging Face Blog | `huggingface.co/blog/feed.xml` | Models, papers, tools |
