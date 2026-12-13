@@ -1,0 +1,48 @@
+name: Daily ai-radar
+
+# Two scheduled runs (IST): 08:00 primary, 21:00 fallback.
+# IST = UTC+5:30, so 08:00 IST = 02:30 UTC and 21:00 IST = 15:30 UTC.
+# The fallback run is a no-op if the morning run already committed
+# (scripts/daily.py exits 0 when today's digest exists) -- it only
+# fires if the morning run failed or was delayed past the day boundary.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-radar-daily
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect today's digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/daily.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md seen.json digests catalog backlog weeks
+          if git diff --cached --quiet; then
+            echo "No changes today (already committed or nothing new) -- skipping."
+            exit 0
+          fi
+          DATE=$(TZ=Asia/Kolkata date +%F)
+          git commit -m "ai: ai-radar digest $DATE"
+          git push
