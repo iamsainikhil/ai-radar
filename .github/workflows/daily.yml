@@ -10,6 +10,11 @@ on:
     - cron: "30 2 * * *"
     - cron: "30 15 * * *"
   workflow_dispatch:
+    inputs:
+      test_fetch:
+        description: "Fetch live sources and print the digest without committing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,11 +35,19 @@ jobs:
           python-version: "3.12"
 
       - name: Collect today's digest
+        if: github.event_name != 'workflow_dispatch' || !inputs.test_fetch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/daily.py
 
+      - name: Test fetch (dry run, writes nothing)
+        if: github.event_name == 'workflow_dispatch' && inputs.test_fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/daily.py --dry-run
+
       - name: Commit and push
+        if: github.event_name != 'workflow_dispatch' || !inputs.test_fetch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
