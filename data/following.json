@@ -1,5 +1,10 @@
 {
-  "accounts": {},
-  "updated": "",
+  "accounts": {
+    "mckaywrigley": {
+      "html_url": "https://github.com/mckaywrigley",
+      "type": "User"
+    }
+  },
+  "updated": "2026-12-15",
   "username": "iamsainikhil"
 }

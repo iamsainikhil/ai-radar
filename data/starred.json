@@ -1,5 +1,1187 @@
 {
-  "repos": {},
-  "updated": "",
+  "repos": {
+    "Anil-matcha/Open-Generative-AI": {
+      "description": "Uncensored AI Image & Video Generator, Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-14T03:30:07Z",
+      "starred_at": "2026-07-14T21:37:33Z",
+      "stars": 39009,
+      "topics": [
+        "ai-image-generation",
+        "ai-video-generation",
+        "fal-ai-alternative",
+        "generative-ai",
+        "image-to-video",
+        "invideo-alternative",
+        "kling-ai",
+        "lipsync",
+        "midjourney-alternative",
+        "open-source",
+        "openrouter-alternative",
+        "seedance-api",
+        "seedance2",
+        "sora-alternative",
+        "spicyapi",
+        "text-to-image",
+        "text-to-video",
+        "uncensored",
+        "uncensored-ai-image-video-generator",
+        "wan-video"
+      ],
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI"
+    },
+    "DenverCoder1/DenverCoder1": {
+      "description": "Jonah Lawrence's Profile README",
+      "language": "",
+      "pushed_at": "2026-12-15T03:12:07Z",
+      "starred_at": "2026-07-25T18:04:13Z",
+      "stars": 750,
+      "topics": [
+        "awesome-readme",
+        "badges",
+        "github",
+        "github-actions",
+        "profile",
+        "profile-readme",
+        "readme",
+        "readme-badges",
+        "readme-md",
+        "shieldsio"
+      ],
+      "url": "https://github.com/DenverCoder1/DenverCoder1"
+    },
+    "EbookFoundation/free-programming-books": {
+      "description": ":books: Freely available programming books",
+      "language": "Python",
+      "pushed_at": "2026-12-15T03:03:35Z",
+      "starred_at": "2026-09-01T16:11:15Z",
+      "stars": 403813,
+      "topics": [
+        "books",
+        "education",
+        "hacktoberfest",
+        "list",
+        "resource"
+      ],
+      "url": "https://github.com/EbookFoundation/free-programming-books"
+    },
+    "GoodDaveJ/plex-sleep-controller": {
+      "description": "python script to control when a windows machine running plex sleeps to save power",
+      "language": "Python",
+      "pushed_at": "2025-03-20T12:11:54Z",
+      "starred_at": "2024-02-06T03:00:43Z",
+      "stars": 1,
+      "topics": [],
+      "url": "https://github.com/GoodDaveJ/plex-sleep-controller"
+    },
+    "Grsmto/simplebar": {
+      "description": "Custom scrollbars vanilla javascript library with native scroll, done simple, lightweight, easy to use and cross-browser.",
+      "language": "TypeScript",
+      "pushed_at": "2025-11-09T20:14:28Z",
+      "starred_at": "2017-09-16T02:03:09Z",
+      "stars": 6406,
+      "topics": [],
+      "url": "https://github.com/Grsmto/simplebar"
+    },
+    "Hipo/university-domains-list-api": {
+      "description": "The API server for the University Domains",
+      "language": "Python",
+      "pushed_at": "2026-11-28T15:28:30Z",
+      "starred_at": "2020-04-04T14:17:19Z",
+      "stars": 226,
+      "topics": [],
+      "url": "https://github.com/Hipo/university-domains-list-api"
+    },
+    "JohnCoates/Aerial": {
+      "description": "Apple TV Aerial Screensaver for Mac",
+      "language": "Swift",
+      "pushed_at": "2026-05-16T13:55:52Z",
+      "starred_at": "2021-02-04T00:57:28Z",
+      "stars": 21356,
+      "topics": [],
+      "url": "https://github.com/JohnCoates/Aerial"
+    },
+    "KillerCodeMonkey/ngx-quill": {
+      "description": "Angular (>=2) components for the Quill Rich Text Editor",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-05T21:57:33Z",
+      "starred_at": "2018-01-03T06:57:12Z",
+      "stars": 1850,
+      "topics": [
+        "angular",
+        "angular-x",
+        "ng",
+        "ngx-quill",
+        "quill",
+        "quill-editor",
+        "quilljs",
+        "renderer",
+        "rich-text",
+        "rich-text-editor",
+        "viewer",
+        "wysiwyg"
+      ],
+      "url": "https://github.com/KillerCodeMonkey/ngx-quill"
+    },
+    "KyleAMathews/typefaces": {
+      "description": "NPM packages for Open Source typefaces",
+      "language": "CSS",
+      "pushed_at": "2023-09-09T15:09:22Z",
+      "starred_at": "2020-06-11T01:19:16Z",
+      "stars": 2586,
+      "topics": [
+        "font",
+        "font-family",
+        "typeface",
+        "typography"
+      ],
+      "url": "https://github.com/KyleAMathews/typefaces"
+    },
+    "MathewSachin/Captura": {
+      "description": "Capture Screen, Audio, Cursor, Mouse Clicks and Keystrokes",
+      "language": "C#",
+      "pushed_at": "2026-05-25T05:07:52Z",
+      "starred_at": "2020-06-28T23:41:07Z",
+      "stars": 10910,
+      "topics": [
+        "capture",
+        "chocolatey",
+        "dotnet",
+        "gif",
+        "keystrokes",
+        "record",
+        "recording",
+        "region-capture",
+        "screen-capture",
+        "screen-recorder",
+        "screencast",
+        "screenshot",
+        "webcam",
+        "windows",
+        "wpf"
+      ],
+      "url": "https://github.com/MathewSachin/Captura"
+    },
+    "Nolanus/ngx-page-scroll": {
+      "description": "Animated scrolling functionality for angular written in pure typescript",
+      "language": "TypeScript",
+      "pushed_at": "2026-07-16T08:45:33Z",
+      "starred_at": "2018-04-15T12:06:38Z",
+      "stars": 468,
+      "topics": [
+        "anchor",
+        "angular",
+        "angular7",
+        "animate",
+        "ngx-page-scroll",
+        "scroll",
+        "scroll-animations",
+        "scrollto"
+      ],
+      "url": "https://github.com/Nolanus/ngx-page-scroll"
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "language": "Python",
+      "pushed_at": "2026-12-11T20:29:35Z",
+      "starred_at": "2026-09-26T20:10:01Z",
+      "stars": 148143,
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "language": "Python",
+      "pushed_at": "2026-12-15T12:05:52Z",
+      "starred_at": "2026-05-17T22:47:18Z",
+      "stars": 188519,
+      "topics": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "n8n-alternative",
+        "no-code",
+        "openai",
+        "python",
+        "self-hosted",
+        "workflow-automation"
+      ],
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    "aaif-goose/goose": {
+      "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+      "language": "Rust",
+      "pushed_at": "2026-12-15T10:02:33Z",
+      "starred_at": "2026-05-17T17:01:52Z",
+      "stars": 57692,
+      "topics": [
+        "acp",
+        "ai",
+        "ai-agents",
+        "mcp"
+      ],
+      "url": "https://github.com/aaif-goose/goose"
+    },
+    "aipotheosis-labs/aci": {
+      "description": "ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps.",
+      "language": "Python",
+      "pushed_at": "2026-12-01T19:12:31Z",
+      "starred_at": "2026-06-30T15:56:40Z",
+      "stars": 4947,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "api",
+        "developer-tools",
+        "function-calling",
+        "integration",
+        "llm",
+        "mcp",
+        "oauth2",
+        "open-source",
+        "permissions",
+        "tools",
+        "vibeops"
+      ],
+      "url": "https://github.com/aipotheosis-labs/aci"
+    },
+    "alvarotrigo/fullPage.js": {
+      "description": "fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-04T17:31:06Z",
+      "starred_at": "2018-08-10T21:43:04Z",
+      "stars": 35335,
+      "topics": [
+        "fullpage",
+        "fullscreen",
+        "javascript",
+        "jquery",
+        "mousewheel",
+        "onepage",
+        "scrolling",
+        "sections",
+        "slide",
+        "slideshow",
+        "snap",
+        "swipe"
+      ],
+      "url": "https://github.com/alvarotrigo/fullPage.js"
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "language": "",
+      "pushed_at": "2026-12-13T11:57:48Z",
+      "starred_at": "2026-09-04T16:51:56Z",
+      "stars": 346394,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+    },
+    "bergben/ng2-scrollimate": {
+      "description": "Pure angular2 directive to trigger animations on scrolling",
+      "language": "TypeScript",
+      "pushed_at": "2017-05-19T19:02:03Z",
+      "starred_at": "2018-08-10T21:56:54Z",
+      "stars": 35,
+      "topics": [],
+      "url": "https://github.com/bergben/ng2-scrollimate"
+    },
+    "bigspotteddog/ScrollToFixed": {
+      "description": "This plugin is used to fix elements on the page (top, bottom, anywhere); however, it still allows the element to continue to move left or right with the horizontal scroll.",
+      "language": "HTML",
+      "pushed_at": "2021-05-06T15:44:27Z",
+      "starred_at": "2017-06-02T00:28:23Z",
+      "stars": 1778,
+      "topics": [],
+      "url": "https://github.com/bigspotteddog/ScrollToFixed"
+    },
+    "blasten/turn.js": {
+      "description": "The page flip effect for HTML5",
+      "language": "JavaScript",
+      "pushed_at": "2024-02-11T20:41:20Z",
+      "starred_at": "2018-02-21T17:19:15Z",
+      "stars": 7498,
+      "topics": [],
+      "url": "https://github.com/blasten/turn.js"
+    },
+    "bootsoon/ng-circle-progress": {
+      "description": "A simple circle progress component created for Angular based on SVG Graphics.",
+      "language": "TypeScript",
+      "pushed_at": "2023-02-04T08:58:37Z",
+      "starred_at": "2018-05-10T09:54:42Z",
+      "stars": 248,
+      "topics": [],
+      "url": "https://github.com/bootsoon/ng-circle-progress"
+    },
+    "callumacrae/futurelink": {
+      "description": ":crystal_ball: Predicts when a link is about to be clicked",
+      "language": "JavaScript",
+      "pushed_at": "2018-08-24T08:22:39Z",
+      "starred_at": "2017-11-05T22:13:04Z",
+      "stars": 153,
+      "topics": [],
+      "url": "https://github.com/callumacrae/futurelink"
+    },
+    "callumacrae/transform-when": {
+      "description": ":film_strip: A library for handing animations combining page position and time",
+      "language": "JavaScript",
+      "pushed_at": "2021-04-16T07:57:18Z",
+      "starred_at": "2017-11-05T22:04:45Z",
+      "stars": 152,
+      "topics": [
+        "animation"
+      ],
+      "url": "https://github.com/callumacrae/transform-when"
+    },
+    "carbon-app/carbon": {
+      "description": ":black_heart: Create and share beautiful images of your source code",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-06T19:54:17Z",
+      "starred_at": "2020-09-01T02:35:28Z",
+      "stars": 36162,
+      "topics": [
+        "beautiful",
+        "carbon",
+        "education",
+        "github-gist",
+        "javascript",
+        "presentation",
+        "sharing",
+        "snippets",
+        "tweet"
+      ],
+      "url": "https://github.com/carbon-app/carbon"
+    },
+    "cbuijs/oisd": {
+      "description": "Optimized version of OISD BlockLists",
+      "language": "",
+      "pushed_at": "2026-12-15T00:17:31Z",
+      "starred_at": "2025-02-18T14:55:20Z",
+      "stars": 145,
+      "topics": [
+        "blacklist",
+        "blocklist",
+        "oisd"
+      ],
+      "url": "https://github.com/cbuijs/oisd"
+    },
+    "cobanov/awesome-jev": {
+      "description": "A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.",
+      "language": "",
+      "pushed_at": "2026-11-14T04:52:05Z",
+      "starred_at": "2026-10-12T19:36:17Z",
+      "stars": 604,
+      "topics": [
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "confidence-aware-ai",
+        "decision-intelligence",
+        "jev",
+        "llm-guardrails",
+        "model-routing",
+        "open-source",
+        "structured-output",
+        "system-one-models",
+        "typesafe-ai"
+      ],
+      "url": "https://github.com/cobanov/awesome-jev"
+    },
+    "daniel-lundin/snabbt.js": {
+      "description": "Fast animations with javascript and CSS transforms",
+      "language": "JavaScript",
+      "pushed_at": "2016-09-10T21:22:34Z",
+      "starred_at": "2017-08-22T23:23:17Z",
+      "stars": 5155,
+      "topics": [],
+      "url": "https://github.com/daniel-lundin/snabbt.js"
+    },
+    "danielleswank/css-parallax-template": {
+      "description": "CSS and HTML template",
+      "language": "CSS",
+      "pushed_at": "2014-05-24T16:19:03Z",
+      "starred_at": "2017-06-02T01:42:30Z",
+      "stars": 11,
+      "topics": [],
+      "url": "https://github.com/danielleswank/css-parallax-template"
+    },
+    "diogomoretti/react-snakke": {
+      "description": "\ud83d\udc0d Reading position indicator for React",
+      "language": "JavaScript",
+      "pushed_at": "2025-07-28T13:57:41Z",
+      "starred_at": "2020-07-14T03:00:10Z",
+      "stars": 303,
+      "topics": [
+        "progress-bar",
+        "react",
+        "react-component"
+      ],
+      "url": "https://github.com/diogomoretti/react-snakke"
+    },
+    "donnemartin/system-design-primer": {
+      "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+      "language": "Python",
+      "pushed_at": "2026-09-15T01:10:09Z",
+      "starred_at": "2026-09-01T16:13:59Z",
+      "stars": 380419,
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview",
+        "interview-practice",
+        "interview-questions",
+        "programming",
+        "python",
+        "system",
+        "web",
+        "web-application",
+        "webapp"
+      ],
+      "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    "dwyl/learn-to-send-email-via-google-script-html-no-server": {
+      "description": ":email: An Example of using an HTML form (e.g: \"Contact Us\" on a website) to send Email without a Backend Server (using a Google Script) perfect for static websites that need to collect data.",
+      "language": "HTML",
+      "pushed_at": "2024-08-04T15:19:00Z",
+      "starred_at": "2017-06-07T06:04:23Z",
+      "stars": 3204,
+      "topics": [
+        "ajax",
+        "email",
+        "example",
+        "form",
+        "google-spreadsheet",
+        "howto",
+        "html-form",
+        "no-server",
+        "static-site",
+        "tutorial"
+      ],
+      "url": "https://github.com/dwyl/learn-to-send-email-via-google-script-html-no-server"
+    },
+    "eduardolundgren/tracking.js": {
+      "description": "A modern approach for Computer Vision on the web",
+      "language": "JavaScript",
+      "pushed_at": "2026-08-11T15:45:33Z",
+      "starred_at": "2017-10-14T04:51:32Z",
+      "stars": 9459,
+      "topics": [],
+      "url": "https://github.com/eduardolundgren/tracking.js"
+    },
+    "elegantapp/pwa-asset-generator": {
+      "description": "Automates PWA asset generation and image declaration. Automatically generates icon and splash screen images, favicons and mstile images. Updates manifest.json and index.html files with the generated\u2026",
+      "language": "TypeScript",
+      "pushed_at": "2026-10-12T18:40:39Z",
+      "starred_at": "2021-02-18T12:18:31Z",
+      "stars": 3043,
+      "topics": [
+        "android",
+        "favicon",
+        "favicon-generator",
+        "html-tags",
+        "icon",
+        "icon-sizes",
+        "image-generation",
+        "ios",
+        "launch-image",
+        "manifest",
+        "manifest-specs",
+        "mstile",
+        "progressive-web-app",
+        "progressive-web-apps",
+        "puppeteer",
+        "pwa",
+        "pwa-assets",
+        "splash-screen",
+        "splash-screens"
+      ],
+      "url": "https://github.com/elegantapp/pwa-asset-generator"
+    },
+    "hwthorn/parallaxify": {
+      "description": "parallaxify is a jQuery plugin that adds parallax effects to elements and backgrounds based on gyroscope sensor or mouse input",
+      "language": "JavaScript",
+      "pushed_at": "2024-08-21T02:46:11Z",
+      "starred_at": "2017-05-23T18:24:26Z",
+      "stars": 352,
+      "topics": [],
+      "url": "https://github.com/hwthorn/parallaxify"
+    },
+    "iamkun/dayjs": {
+      "description": "\u23f0 Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-15T04:51:29Z",
+      "starred_at": "2020-10-05T02:19:16Z",
+      "stars": 48620,
+      "topics": [
+        "date",
+        "date-formatting",
+        "datetime",
+        "dayjs",
+        "moment",
+        "time"
+      ],
+      "url": "https://github.com/iamkun/dayjs"
+    },
+    "iamsainikhil/weather-react": {
+      "description": "A robust weather application to provide current, 48 hours and 8-day weather forecast based on your geolocation built with \u2764\ufe0f using React. Weather forecast data is powered by OpenWeather and Wind map\u2026",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-15T00:56:59Z",
+      "starred_at": "2025-09-22T14:35:45Z",
+      "stars": 102,
+      "topics": [
+        "javascript",
+        "openweathermap-api",
+        "react",
+        "react-hooks",
+        "scss",
+        "tailwindcss",
+        "weather",
+        "weather-forecast",
+        "windy"
+      ],
+      "url": "https://github.com/iamsainikhil/weather-react"
+    },
+    "imakewebthings/waypoints": {
+      "description": "Waypoints is a library that makes it easy to execute a function whenever you scroll to an element.",
+      "language": "JavaScript",
+      "pushed_at": "2022-11-18T05:01:47Z",
+      "starred_at": "2017-05-16T21:41:56Z",
+      "stars": 10290,
+      "topics": [],
+      "url": "https://github.com/imakewebthings/waypoints"
+    },
+    "inuyaksa/jquery.nicescroll": {
+      "description": "nicescroll plugin for jquery - scrollbars like iphone/ipad",
+      "language": "JavaScript",
+      "pushed_at": "2024-01-04T07:55:19Z",
+      "starred_at": "2017-09-26T00:51:57Z",
+      "stars": 3564,
+      "topics": [],
+      "url": "https://github.com/inuyaksa/jquery.nicescroll"
+    },
+    "jaysalvat/buzz": {
+      "description": "Buzz is a small but powerful Javascript library that allows you to easily take advantage of the new HTML5 audio element. It tries to degrade silently on non-modern browsers.",
+      "language": "JavaScript",
+      "pushed_at": "2026-02-18T14:00:51Z",
+      "starred_at": "2018-02-06T19:05:37Z",
+      "stars": 1206,
+      "topics": [],
+      "url": "https://github.com/jaysalvat/buzz"
+    },
+    "jlevy/og-equity-compensation": {
+      "description": "Stock options, RSUs, taxes, read the latest edition: www.holloway.com/ec",
+      "language": "",
+      "pushed_at": "2026-06-02T19:41:38Z",
+      "starred_at": "2025-04-14T01:05:25Z",
+      "stars": 11520,
+      "topics": [],
+      "url": "https://github.com/jlevy/og-equity-compensation"
+    },
+    "jwasham/coding-interview-university": {
+      "description": "A complete computer science study plan to become a software engineer.",
+      "language": "",
+      "pushed_at": "2026-11-07T16:03:02Z",
+      "starred_at": "2026-09-04T16:51:06Z",
+      "stars": 365750,
+      "topics": [
+        "algorithm",
+        "algorithms",
+        "coding-interview",
+        "coding-interviews",
+        "computer-science",
+        "data-structures",
+        "interview",
+        "interview-prep",
+        "interview-preparation",
+        "programming-interviews",
+        "software-engineering",
+        "study-plan"
+      ],
+      "url": "https://github.com/jwasham/coding-interview-university"
+    },
+    "kenwheeler/slick": {
+      "description": "the last carousel you'll ever need",
+      "language": "JavaScript",
+      "pushed_at": "2026-09-14T12:47:41Z",
+      "starred_at": "2018-08-10T22:02:42Z",
+      "stars": 28498,
+      "topics": [],
+      "url": "https://github.com/kenwheeler/slick"
+    },
+    "krasimir/octolife": {
+      "description": "Small project that shows your life in GitHub",
+      "language": "JavaScript",
+      "pushed_at": "2021-01-16T08:19:06Z",
+      "starred_at": "2020-10-03T15:39:04Z",
+      "stars": 59,
+      "topics": [],
+      "url": "https://github.com/krasimir/octolife"
+    },
+    "lowlighter/lowlighter": {
+      "description": "\ud83e\udd91 A GitHub profile auto-generated with metrics, starred topics, an isometric contribution calendar, suggested music tracks, website performances, most used languages, etc. !",
+      "language": "",
+      "pushed_at": "2025-11-25T23:52:25Z",
+      "starred_at": "2022-01-23T01:21:51Z",
+      "stars": 246,
+      "topics": [
+        "developer",
+        "github-readme",
+        "profile",
+        "readme-profile"
+      ],
+      "url": "https://github.com/lowlighter/lowlighter"
+    },
+    "lowlighter/metrics": {
+      "description": "\ud83d\udcca An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!",
+      "language": "JavaScript",
+      "pushed_at": "2026-05-29T21:41:23Z",
+      "starred_at": "2021-02-23T17:55:52Z",
+      "stars": 17537,
+      "topics": [
+        "automated",
+        "automation",
+        "github",
+        "github-action",
+        "github-api",
+        "github-metrics",
+        "github-profile",
+        "javascript",
+        "metrics",
+        "profile",
+        "profile-card",
+        "profile-readme",
+        "readme",
+        "readme-generator",
+        "readme-profile",
+        "svg-image"
+      ],
+      "url": "https://github.com/lowlighter/metrics"
+    },
+    "marcelodolza/iziModal": {
+      "description": "Elegant, responsive, flexible and lightweight modal plugin with jQuery.",
+      "language": "CSS",
+      "pushed_at": "2024-08-07T01:47:13Z",
+      "starred_at": "2017-10-06T10:28:24Z",
+      "stars": 2141,
+      "topics": [
+        "dialog",
+        "javascript",
+        "jquery",
+        "jquery-plugin",
+        "modal",
+        "modal-dialog",
+        "modal-dialogs",
+        "modals"
+      ],
+      "url": "https://github.com/marcelodolza/iziModal"
+    },
+    "mathdroid/covid-19-api": {
+      "description": "COVID-19 global data (from JHU CSSE for now) as-a-service",
+      "language": "TypeScript",
+      "pushed_at": "2023-03-27T22:09:13Z",
+      "starred_at": "2020-04-20T03:58:45Z",
+      "stars": 1347,
+      "topics": [],
+      "url": "https://github.com/mathdroid/covid-19-api"
+    },
+    "maxwellito/vivus": {
+      "description": "JavaScript library to make drawing animation on SVG",
+      "language": "JavaScript",
+      "pushed_at": "2022-07-06T22:16:59Z",
+      "starred_at": "2017-10-10T22:33:07Z",
+      "stars": 15510,
+      "topics": [],
+      "url": "https://github.com/maxwellito/vivus"
+    },
+    "mckaywrigley/chatbot-ui": {
+      "description": "AI chat for any model.",
+      "language": "TypeScript",
+      "pushed_at": "2024-08-03T00:38:07Z",
+      "starred_at": "2024-12-09T17:07:37Z",
+      "stars": 33290,
+      "topics": [],
+      "url": "https://github.com/mckaywrigley/chatbot-ui"
+    },
+    "mckaywrigley/paul-graham-gpt": {
+      "description": "RAG on Paul Graham's essays.",
+      "language": "TypeScript",
+      "pushed_at": "2023-07-28T17:50:55Z",
+      "starred_at": "2024-12-09T17:07:02Z",
+      "stars": 2656,
+      "topics": [],
+      "url": "https://github.com/mckaywrigley/paul-graham-gpt"
+    },
+    "mlc-ai/web-llm": {
+      "description": "High-performance In-browser LLM Inference Engine",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-12T07:36:43Z",
+      "starred_at": "2026-05-18T00:34:56Z",
+      "stars": 19461,
+      "topics": [
+        "chatgpt",
+        "deep-learning",
+        "language-model",
+        "llm",
+        "tvm",
+        "webgpu",
+        "webml"
+      ],
+      "url": "https://github.com/mlc-ai/web-llm"
+    },
+    "multifol-io/financial-variables": {
+      "description": "A repository to help share financial-variables that people and tools care about",
+      "language": "",
+      "pushed_at": "2025-11-18T16:31:13Z",
+      "starred_at": "2026-06-21T03:50:25Z",
+      "stars": 17,
+      "topics": [
+        "employer-retirement-data",
+        "irs-data"
+      ],
+      "url": "https://github.com/multifol-io/financial-variables"
+    },
+    "n8n-io/n8n": {
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T12:07:21Z",
+      "starred_at": "2026-06-30T15:56:43Z",
+      "stars": 214207,
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    "nilbuild/driver.js": {
+      "description": "A lightweight, dependency-free JavaScript library for guiding user focus across the page.",
+      "language": "TypeScript",
+      "pushed_at": "2026-11-14T15:25:19Z",
+      "starred_at": "2019-03-12T01:17:34Z",
+      "stars": 27381,
+      "topics": [
+        "feature-introductions",
+        "overlay",
+        "overlays",
+        "popover",
+        "product-tour",
+        "product-tours",
+        "spotlight",
+        "tour",
+        "user-onboarding",
+        "walkthrough"
+      ],
+      "url": "https://github.com/nilbuild/driver.js"
+    },
+    "patrickkunka/mixitup": {
+      "description": "A high-performance, dependency-free library for animated filtering, sorting, insertion, removal and more",
+      "language": "JavaScript",
+      "pushed_at": "2024-10-30T14:02:46Z",
+      "starred_at": "2017-09-26T00:38:06Z",
+      "stars": 4517,
+      "topics": [
+        "animation",
+        "dom-manipulation",
+        "filter",
+        "sort",
+        "vanilla-js"
+      ],
+      "url": "https://github.com/patrickkunka/mixitup"
+    },
+    "pixelsign/html5-device-mockups": {
+      "description": "HTML5 mockups of popular devices, to showcase your portfolio and spice up your website.",
+      "language": "SCSS",
+      "pushed_at": "2026-11-20T15:51:54Z",
+      "starred_at": "2017-10-21T21:43:27Z",
+      "stars": 3673,
+      "topics": [],
+      "url": "https://github.com/pixelsign/html5-device-mockups"
+    },
+    "prismicio/awesome-prismic": {
+      "description": "A curated list of awesome things related to Prismic",
+      "language": "",
+      "pushed_at": "2022-09-19T10:23:34Z",
+      "starred_at": "2020-08-17T17:36:08Z",
+      "stars": 94,
+      "topics": [],
+      "url": "https://github.com/prismicio/awesome-prismic"
+    },
+    "rahuldkjain/github-profile-readme-generator": {
+      "description": "\ud83d\ude80 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal UI.",
+      "language": "TypeScript",
+      "pushed_at": "2025-10-28T10:27:15Z",
+      "starred_at": "2020-10-12T01:25:09Z",
+      "stars": 24508,
+      "topics": [
+        "gatsby",
+        "generator",
+        "github",
+        "hacktoberfest",
+        "markdown",
+        "react",
+        "readme"
+      ],
+      "url": "https://github.com/rahuldkjain/github-profile-readme-generator"
+    },
+    "react-icons/react-icons": {
+      "description": "svg react icons of popular icon packs",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-11T10:34:10Z",
+      "starred_at": "2020-07-14T17:32:46Z",
+      "stars": 12701,
+      "topics": [
+        "icons",
+        "react",
+        "svg-icons"
+      ],
+      "url": "https://github.com/react-icons/react-icons"
+    },
+    "rohitg00/agentmemory": {
+      "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T10:18:29Z",
+      "starred_at": "2026-09-24T17:54:31Z",
+      "stars": 30936,
+      "topics": [
+        "agentmemory",
+        "agents",
+        "ai",
+        "claude",
+        "claudecode",
+        "codex",
+        "copilot",
+        "cursor",
+        "dsh-plugin",
+        "genai",
+        "harness",
+        "hermes",
+        "memory",
+        "omp",
+        "openclaw",
+        "opencode",
+        "pi"
+      ],
+      "url": "https://github.com/rohitg00/agentmemory"
+    },
+    "s-yadav/ScrollMenu": {
+      "description": "A new interface to replace your old boring scrollbar",
+      "language": "JavaScript",
+      "pushed_at": "2021-09-23T16:11:31Z",
+      "starred_at": "2017-09-06T18:41:44Z",
+      "stars": 201,
+      "topics": [],
+      "url": "https://github.com/s-yadav/ScrollMenu"
+    },
+    "sampotts/plyr": {
+      "description": "Deprecated in favour of Video.js 10; security updates only. Simple HTML5, YouTube and Vimeo player.",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-01T05:37:53Z",
+      "starred_at": "2019-02-18T21:16:17Z",
+      "stars": 29960,
+      "topics": [
+        "deprecated",
+        "html5-video",
+        "javascript",
+        "plyr",
+        "videojs",
+        "vimeo",
+        "youtube"
+      ],
+      "url": "https://github.com/sampotts/plyr"
+    },
+    "sindresorhus/awesome": {
+      "description": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "language": "",
+      "pushed_at": "2026-09-02T02:10:47Z",
+      "starred_at": "2026-03-09T21:27:07Z",
+      "stars": 553006,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ],
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    "sofn-xyz/mailing": {
+      "description": "Build, test, send emails with React",
+      "language": "TypeScript",
+      "pushed_at": "2026-07-10T17:53:51Z",
+      "starred_at": "2022-08-08T13:51:24Z",
+      "stars": 3605,
+      "topics": [],
+      "url": "https://github.com/sofn-xyz/mailing"
+    },
+    "soulwire/sketch.js": {
+      "description": "Cross-Platform JavaScript Creative Coding Framework",
+      "language": "JavaScript",
+      "pushed_at": "2023-09-16T03:41:59Z",
+      "starred_at": "2017-06-05T23:40:43Z",
+      "stars": 4120,
+      "topics": [],
+      "url": "https://github.com/soulwire/sketch.js"
+    },
+    "stephanwagner/jBox": {
+      "description": "jBox is a jQuery plugin that makes it easy to create customizable tooltips, modal windows, image galleries and more.",
+      "language": "JavaScript",
+      "pushed_at": "2025-12-27T03:49:59Z",
+      "starred_at": "2017-10-09T18:04:00Z",
+      "stars": 1386,
+      "topics": [
+        "alert",
+        "confirm",
+        "confirmation-dialog",
+        "confirmation-modal",
+        "customizable-tooltips",
+        "dialog",
+        "image-gallery",
+        "javascript",
+        "jbox",
+        "jquery-plugin",
+        "lightbox",
+        "modal",
+        "modal-dialog",
+        "modal-window",
+        "modal-windows",
+        "notice",
+        "popup",
+        "popup-message",
+        "popup-window",
+        "tooltip"
+      ],
+      "url": "https://github.com/stephanwagner/jBox"
+    },
+    "superdesigndev/superdesign": {
+      "description": "AI Product Design Agent - Open Source",
+      "language": "TypeScript",
+      "pushed_at": "2026-06-29T04:55:32Z",
+      "starred_at": "2026-06-29T19:35:07Z",
+      "stars": 7686,
+      "topics": [],
+      "url": "https://github.com/superdesigndev/superdesign"
+    },
+    "syntaxhighlighter/syntaxhighlighter": {
+      "description": "SyntaxHighlighter is a fully functional self-contained code syntax highlighter developed in JavaScript.",
+      "language": "JavaScript",
+      "pushed_at": "2020-04-18T00:30:20Z",
+      "starred_at": "2017-10-11T23:27:52Z",
+      "stars": 5291,
+      "topics": [],
+      "url": "https://github.com/syntaxhighlighter/syntaxhighlighter"
+    },
+    "terwanerik/ScrollTrigger": {
+      "description": "Let your page react to scroll changes.",
+      "language": "JavaScript",
+      "pushed_at": "2023-08-14T15:10:12Z",
+      "starred_at": "2017-07-02T18:17:41Z",
+      "stars": 3965,
+      "topics": [
+        "animation",
+        "css",
+        "html-element",
+        "javascript",
+        "scrolltrigger",
+        "trigger",
+        "user-scrolls"
+      ],
+      "url": "https://github.com/terwanerik/ScrollTrigger"
+    },
+    "tgomilar/paroller.js": {
+      "description": "Parallax scrolling jQuery plugin",
+      "language": "HTML",
+      "pushed_at": "2026-12-07T04:41:21Z",
+      "starred_at": "2017-06-02T01:46:28Z",
+      "stars": 604,
+      "topics": [
+        "data-paroller-factor",
+        "jquery",
+        "jquery-plugin",
+        "parallax",
+        "plugin",
+        "scrolling"
+      ],
+      "url": "https://github.com/tgomilar/paroller.js"
+    },
+    "theothernt/AerialViews": {
+      "description": "A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.",
+      "language": "Kotlin",
+      "pushed_at": "2026-12-14T21:47:13Z",
+      "starred_at": "2024-09-26T16:25:45Z",
+      "stars": 1255,
+      "topics": [
+        "android",
+        "android-tv",
+        "chromecast",
+        "exoplayer2",
+        "google-tv",
+        "kotlin",
+        "media3-exoplayer",
+        "nvidia-shield",
+        "screensaver"
+      ],
+      "url": "https://github.com/theothernt/AerialViews"
+    },
+    "thisissoon/angular-scrollspy": {
+      "description": "A simple lightweight library for Angular which automatically updates links to indicate the currently active section in the viewport",
+      "language": "TypeScript",
+      "pushed_at": "2019-02-05T12:50:00Z",
+      "starred_at": "2018-04-15T12:23:53Z",
+      "stars": 34,
+      "topics": [
+        "angular",
+        "component",
+        "directive",
+        "directives",
+        "navbar",
+        "navigation",
+        "navigationbar",
+        "ngx",
+        "ngx-library",
+        "ngx-scroll-spy",
+        "ngx-scrollspy",
+        "scrolling",
+        "scrollspy"
+      ],
+      "url": "https://github.com/thisissoon/angular-scrollspy"
+    },
+    "trekhleb/javascript-algorithms": {
+      "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+      "language": "JavaScript",
+      "pushed_at": "2026-07-26T02:43:08Z",
+      "starred_at": "2026-09-04T16:53:43Z",
+      "stars": 196760,
+      "topics": [
+        "algorithm",
+        "algorithms",
+        "computer-science",
+        "data-structures",
+        "interview",
+        "interview-preparation",
+        "javascript",
+        "javascript-algorithms"
+      ],
+      "url": "https://github.com/trekhleb/javascript-algorithms"
+    },
+    "vercel/swr": {
+      "description": "React Hooks for Data Fetching",
+      "language": "TypeScript",
+      "pushed_at": "2026-10-16T17:57:58Z",
+      "starred_at": "2020-05-01T21:57:14Z",
+      "stars": 32499,
+      "topics": [
+        "cache",
+        "data",
+        "data-fetching",
+        "fetch",
+        "hook",
+        "hooks",
+        "nextjs",
+        "react",
+        "react-native",
+        "stale-while-revalidate",
+        "suspense",
+        "swr",
+        "vercel"
+      ],
+      "url": "https://github.com/vercel/swr"
+    },
+    "verlok/vanilla-lazyload": {
+      "description": "LazyLoad is a lightweight, flexible script that speeds up your website by deferring the loading of your below-the-fold images, backgrounds, videos, iframes and scripts to when they will enter the\u2026",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-07T06:22:35Z",
+      "starred_at": "2017-09-26T01:17:03Z",
+      "stars": 7847,
+      "topics": [
+        "hacktoberfest",
+        "iframes",
+        "images",
+        "intersectionobserver",
+        "lazy-loading",
+        "lazy-sizes",
+        "lazyload",
+        "lazyload-iframes",
+        "lazyload-images",
+        "lazyload-script",
+        "lazyload-videos",
+        "picture",
+        "picture-tag",
+        "responsive-images",
+        "srcset",
+        "srcset-sizes",
+        "vanilla-javascript",
+        "vanilla-js",
+        "videos",
+        "webp"
+      ],
+      "url": "https://github.com/verlok/vanilla-lazyload"
+    },
+    "withastro/astro": {
+      "description": "The web framework for content-driven websites.",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T11:18:06Z",
+      "starred_at": "2021-07-15T23:14:03Z",
+      "stars": 64611,
+      "topics": [
+        "astro",
+        "blog",
+        "browser",
+        "components",
+        "hybrid",
+        "islands",
+        "node",
+        "server",
+        "static",
+        "static-site-generator",
+        "universal"
+      ],
+      "url": "https://github.com/withastro/astro"
+    }
+  },
+  "updated": "2026-12-15",
   "username": "iamsainikhil"
 }

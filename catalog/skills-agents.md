@@ -13,3 +13,29 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[How decades of human management research could guide the design of AI agent teams](https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/)** · skills/agents/workflows
 
   > Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles f…
+
+### 2026-12-15
+
+- **[How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex)** · skills/agents/workflows
+
+  > MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a…
+
+- **[At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex)** · skills/agents/workflows
+
+  > From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+
+- **[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)** · skills/agents/workflows
+
+  > shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video…
+
+- **[Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks](https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/)** · skills/agents/workflows
+
+  > A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The…
+
+- **[This developer got a real college diploma while an AI agent handled his coursework and exams](https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/)** · skills/agents/workflows
+
+  > Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without…
+
+- **[The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)** · skills/agents/workflows
+
+  > The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.

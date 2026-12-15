@@ -22,3 +22,13 @@ newest last, deduped by URL.
 - **[Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/)** · models
 
   > Panos Panay hints at smart glasses and various form factors.
+
+### 2026-12-15
+
+- **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** · models
+
+  > It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of…
+
+- **[OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)** · models
+
+  > OpenAI's new "Skydive" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI…
