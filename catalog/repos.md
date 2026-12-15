@@ -28,3 +28,45 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · repos
 
   > Open-source real-time global intelligence dashboard, REST API, and MCP server, live geopolitics, conflicts, shipping chokepoints, markets,…
+
+### 2026-12-15
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · repos
+
+  > A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** · repos
+
+  > Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby,…
+
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** · repos
+
+  > f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** · repos
+
+  > Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time…
+
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · repos
+
+  > The Super Game Agent, ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+…
+
+- **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** · repos
+
+  > Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in…
+
+- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** · repos
+
+  > Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload…
+
+- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** · repos
+
+  > KuroCat, Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
+
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** · repos
+
+  > LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+
+- **[mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote)** · repos
+
+  > There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and…

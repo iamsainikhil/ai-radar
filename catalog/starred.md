@@ -4,5 +4,39 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-_Patterns will appear here after the first scheduled run._
+**Public stars tracked:** 76 · **Last checked:** 2026-12-15
+
+**Top topics:** javascript (9) · ai (5) · react (5) · ai-agents (4) · agents (4) · mcp (4) · awesome (3) · awesome-list (3)
+
+**Top languages:** JavaScript (28) · TypeScript (20) · Python (7) · CSS (3) · HTML (3)
 <!-- PATTERNS:END -->
+
+### 2026-12-15
+
+- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · GitHub stars · ★ 214,207 · pushed 2026-12-15 · TypeScript
+
+  > Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** · GitHub stars · ★ 188,519 · pushed 2026-12-15 · Python
+
+  > AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and…
+
+- **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** · GitHub stars · ★ 30,936 · pushed 2026-12-15 · TypeScript
+
+  > #1 Persistent memory for AI coding agents based on real-world benchmarks
+
+- **[aaif-goose/goose](https://github.com/aaif-goose/goose)** · GitHub stars · ★ 57,692 · pushed 2026-12-15 · Rust
+
+  > an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+
+- **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** · GitHub stars · ★ 39,009 · pushed 2026-12-14 · JavaScript
+
+  > Uncensored AI Image & Video Generator, Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters.…
+
+- **[mlc-ai/web-llm](https://github.com/mlc-ai/web-llm)** · GitHub stars · ★ 19,461 · pushed 2026-12-12 · TypeScript
+
+  > High-performance In-browser LLM Inference Engine
+
+- **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** · GitHub stars · ★ 148,143 · pushed 2026-12-11 · Python
+
+  > 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
