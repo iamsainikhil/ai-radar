@@ -32,3 +32,27 @@ newest last, deduped by URL.
 - **[OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)** · models
 
   > OpenAI's new "Skydive" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI…
+
+### 2026-12-16
+
+- **[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)** · models
+
+- **[Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)** · models
+
+- **[Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)** · models
+
+- **[Google opens background Computer Use to free Gemini Mac users](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/)** · models
+
+  > Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving…
+
+- **[Deepseek's newest model beat rivals on hacking performance and price](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)** · models
+
+  > Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo…
+
+- **[Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass](https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/)** · models
+
+  > Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with…
+
+- **[Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)** · models
+
+  > The DeepMind team believes Lyria 4 can be an element of your creative expression.

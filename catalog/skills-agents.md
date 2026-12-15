@@ -39,3 +39,11 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)** · skills/agents/workflows
 
   > The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.
+
+### 2026-12-16
+
+- **[How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)** · skills/agents/workflows
+
+  > Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+
+- **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)** · skills/agents/workflows

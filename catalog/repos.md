@@ -70,3 +70,21 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote)** · repos
 
   > There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and…
+
+### 2026-12-16
+
+- **[erick-hj010/muse-self-guide](https://github.com/erick-hj010/muse-self-guide)** · repos
+
+  > 把 Muse 用成班子：一个技能装上，她自己盘点、逐个问确认、一步步落地立班子，再逐个推荐安装可选技能，每日自升级等主人审核。
+
+- **[Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai)** · repos
+
+  > One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok…
+
+- **[openwaka/openwaka](https://github.com/openwaka/openwaka)** · repos
+
+  > Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+
+- **[Joker-x-dev/DeftHand](https://github.com/Joker-x-dev/DeftHand)** · repos
+
+  > An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.

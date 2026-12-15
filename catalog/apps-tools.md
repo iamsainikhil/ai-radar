@@ -2,3 +2,9 @@
 
 AI apps and developer tools worth trying. Auto-appended by
 `scripts/daily.py`; newest last, deduped by URL.
+
+### 2026-12-16
+
+- **[Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)** · apps/tools
+
+  > The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.

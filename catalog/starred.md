@@ -4,7 +4,7 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-**Public stars tracked:** 76 · **Last checked:** 2026-12-15
+**Public stars tracked:** 76 · **Last checked:** 2026-12-16
 
 **Top topics:** javascript (9) · ai (5) · react (5) · ai-agents (4) · agents (4) · mcp (4) · awesome (3) · awesome-list (3)
 
@@ -40,3 +40,9 @@ repos, plus patterns in topics and languages.
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** · GitHub stars · ★ 148,143 · pushed 2026-12-11 · Python
 
   > 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+
+### 2026-12-16
+
+- **[cobanov/awesome-jev](https://github.com/cobanov/awesome-jev)** · GitHub stars · ★ 604 · pushed 2026-12-15
+
+  > A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.
