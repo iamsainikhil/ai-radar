@@ -8,3 +8,9 @@ AI apps and developer tools worth trying. Auto-appended by
 - **[Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)** · apps/tools
 
   > The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
+
+### 2026-12-17
+
+- **[Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/)** · apps/tools
+
+  > US tech firms found Russian recruiters using their AI and social media tools.
