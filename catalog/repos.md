@@ -88,3 +88,29 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[Joker-x-dev/DeftHand](https://github.com/Joker-x-dev/DeftHand)** · repos
 
   > An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
+
+### 2026-12-17
+
+- **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** · repos
+
+  > 🎬 Open-source Higgsfield & LibTV alternative, 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built…
+
+- **[soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity)** · repos
+
+  > Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a…
+
+- **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · repos
+
+  > Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+
+- **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** · repos
+
+  > Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text…
+
+- **[TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive)** · repos
+
+  > A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm.…
+
+- **[SaschaHeyer/model-bunker](https://github.com/SaschaHeyer/model-bunker)** · repos
+
+  > Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) +…

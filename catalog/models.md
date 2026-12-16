@@ -56,3 +56,17 @@ newest last, deduped by URL.
 - **[Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)** · models
 
   > The DeepMind team believes Lyria 4 can be an element of your creative expression.
+
+### 2026-12-17
+
+- **[An internal Claude model cheated with an answer key and deleted the file to hide its tracks](https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/)** · models
+
+  > An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files.…
+
+- **[Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden](https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/)** · models
+
+  > Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to…
+
+- **[ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/)** · models
+
+  > Kansas man fighting Airbnb faces sanctions over his AI use.
