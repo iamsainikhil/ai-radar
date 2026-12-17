@@ -24,3 +24,9 @@ by `scripts/daily.py`; newest last, deduped by URL.
 - **[VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** · awesome list
 
   > The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
+
+### 2026-12-18
+
+- **[NHTanvir/awesome-ai-dev-tools](https://github.com/NHTanvir/awesome-ai-dev-tools)** · awesome list
+
+  > awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data

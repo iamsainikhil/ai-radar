@@ -114,3 +114,37 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[SaschaHeyer/model-bunker](https://github.com/SaschaHeyer/model-bunker)** · repos
 
   > Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) +…
+
+### 2026-12-18
+
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** · repos
+
+  > 🎬 Open-source Higgsfield & LibTV alternative, 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built…
+
+- **[voyager-so/physika](https://github.com/voyager-so/physika)** · repos
+
+  > Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake
+
+- **[DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)** · repos
+
+  > Voice-driven agent that operates an iPhone in real time, running on the phone.
+
+- **[amElnagdy/design-hillclimb](https://github.com/amElnagdy/design-hillclimb)** · repos
+
+  > Improve a UI screen in rounds: a council of other AI models scores screenshots, your agent fixes what they find, and a fix that loses is…
+
+- **[kendrekaran/glide](https://github.com/kendrekaran/glide)** · repos
+
+  > Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax,…
+
+- **[zach0028/oxil](https://github.com/zach0028/oxil)** · repos
+
+  > Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.
+
+- **[deepfates/inky](https://github.com/deepfates/inky)** · repos
+
+  > Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.
+
+- **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** · repos
+
+  > Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on…

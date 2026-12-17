@@ -61,3 +61,9 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)** · skills/agents/workflows
 
   > Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags:…
+
+### 2026-12-18
+
+- **[Arm and Anthropic want one standard for AI agents in robotics and industry](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/)** · skills/agents/workflows
+
+  > Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The…
