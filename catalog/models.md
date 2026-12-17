@@ -70,3 +70,15 @@ newest last, deduped by URL.
 - **[ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/)** · models
 
   > Kansas man fighting Airbnb faces sanctions over his AI use.
+
+### 2026-12-18
+
+- **[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)** · models
+
+- **[LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/)** · models
+
+  > With AIbyME, the new monitors can have an area dedicated to a chatbot.
+
+- **[Open models had a moment this year: Here's what you need to know about them.](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/)** · models
+
+  > Experts explain why open models don’t work quite like open source software.
