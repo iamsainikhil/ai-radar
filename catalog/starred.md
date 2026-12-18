@@ -4,11 +4,11 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-**Public stars tracked:** 76 · **Last checked:** 2026-12-18
+**Public stars tracked:** 77 · **Last checked:** 2026-12-19
 
-**Top topics:** javascript (9) · ai (5) · react (5) · ai-agents (4) · agents (4) · mcp (4) · awesome (3) · awesome-list (3)
+**Top topics:** javascript (9) · ai (5) · react (5) · animation (4) · ai-agents (4) · agents (4) · mcp (4) · claude (3)
 
-**Top languages:** JavaScript (28) · TypeScript (20) · Python (7) · CSS (3) · HTML (3)
+**Top languages:** JavaScript (29) · TypeScript (20) · Python (7) · CSS (3) · HTML (3)
 <!-- PATTERNS:END -->
 
 ### 2026-12-15
@@ -46,3 +46,9 @@ repos, plus patterns in topics and languages.
 - **[cobanov/awesome-jev](https://github.com/cobanov/awesome-jev)** · GitHub stars · ★ 604 · pushed 2026-12-15
 
   > A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.
+
+### 2026-12-19
+
+- **[nexu-io/motion-anything](https://github.com/nexu-io/motion-anything)** · GitHub stars · ★ 1,194 · starred 2026-12-17 · JavaScript
+
+  > ✨ The agentic motion layer, an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation.

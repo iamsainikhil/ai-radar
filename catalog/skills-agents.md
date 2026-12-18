@@ -67,3 +67,19 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Arm and Anthropic want one standard for AI agents in robotics and industry](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/)** · skills/agents/workflows
 
   > Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The…
+
+### 2026-12-19
+
+- **[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)** · skills/agents/workflows
+
+- **[llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)** · skills/agents/workflows
+
+  > Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI…
+
+- **[Google launches Gemini Helium, a fast new AI model for everyday work and AI agents](https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/)** · skills/agents/workflows
+
+  > Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its…
+
+- **[Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests](https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/)** · skills/agents/workflows
+
+  > Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The…

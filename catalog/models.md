@@ -82,3 +82,13 @@ newest last, deduped by URL.
 - **[Open models had a moment this year: Here's what you need to know about them.](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/)** · models
 
   > Experts explain why open models don’t work quite like open source software.
+
+### 2026-12-19
+
+- **[GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time](https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/)** · models
+
+  > OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond…
+
+- **[Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)** · models
+
+  > Gemini Helium outclasses Hydrogen while using fewer tokens.
