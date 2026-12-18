@@ -148,3 +148,37 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** · repos
 
   > Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on…
+
+### 2026-12-19
+
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · repos
+
+  > Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any…
+
+- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** · repos
+
+  > Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux, real-time voice, click-through screen annotation,…
+
+- **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** · repos
+
+  > Wish-driven coding for production-grade products, Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s…
+
+- **[xuliang2024/lowb](https://github.com/xuliang2024/lowb)** · repos
+
+  > AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+…
+
+- **[rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)** · repos
+
+  > Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep)…
+
+- **[yyexee/stocks-agent](https://github.com/yyexee/stocks-agent)** · repos
+
+  > stocks agent, a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.
+
+- **[willsshan/kaze](https://github.com/willsshan/kaze)** · repos
+
+  > A personal agent that knows you, everything it remembers is plain Markdown in your own notes folder.
+
+- **[AutonomOps/OpenDevv](https://github.com/AutonomOps/OpenDevv)** · repos
+
+  > The open-source Personal AI Software Engineer.
