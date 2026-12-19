@@ -83,3 +83,21 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests](https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/)** · skills/agents/workflows
 
   > Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The…
+
+### 2026-12-20
+
+- **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)** · skills/agents/workflows
+
+  > OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers…
+
+- **[How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)** · skills/agents/workflows
+
+  > Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
+
+- **[OpenAI's AI agents took on more research decisions while humans lost track](https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)** · skills/agents/workflows
+
+  > OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of…
+
+- **[Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows](https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/)** · skills/agents/workflows
+
+  > Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral…

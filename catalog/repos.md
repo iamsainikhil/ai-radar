@@ -182,3 +182,13 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[AutonomOps/OpenDevv](https://github.com/AutonomOps/OpenDevv)** · repos
 
   > The open-source Personal AI Software Engineer.
+
+### 2026-12-20
+
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · repos
+
+  > 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.
+
+- **[51bodila/multi-model-cheat-codes](https://github.com/51bodila/multi-model-cheat-codes)** · repos
+
+  > please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain,…

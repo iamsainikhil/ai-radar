@@ -92,3 +92,9 @@ newest last, deduped by URL.
 - **[Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)** · models
 
   > Gemini Helium outclasses Hydrogen while using fewer tokens.
+
+### 2026-12-20
+
+- **[Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)** · models
+
+  > Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
