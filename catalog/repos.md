@@ -192,3 +192,33 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[51bodila/multi-model-cheat-codes](https://github.com/51bodila/multi-model-cheat-codes)** · repos
 
   > please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain,…
+
+### 2026-12-21
+
+- **[sol1560/Captae](https://github.com/sol1560/Captae)** · repos
+
+  > Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · repos
+
+  > Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources,…
+
+- **[bharinosha/stock-research](https://github.com/bharinosha/stock-research)** · repos
+
+  > stock research, open-source AI agent skills for stock analysis, options research and financial research.
+
+- **[AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa)** · repos
+
+  > Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice…
+
+- **[ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft)** · repos
+
+  > Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with…
+
+- **[witnesstodark/broken-sky](https://github.com/witnesstodark/broken-sky)** · repos
+
+  > World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.
+
+- **[morel-ai-lab/morel-flash](https://github.com/morel-ai-lab/morel-flash)** · repos
+
+  > Open linear-time language model research by MoreL AI / 墨理AI, delta-rule matrix memory + decay gating + half sliding-window attention.

@@ -4,11 +4,11 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-**Public stars tracked:** 77 · **Last checked:** 2026-12-20
+**Public stars tracked:** 78 · **Last checked:** 2026-12-21
 
 **Top topics:** javascript (9) · ai (5) · react (5) · animation (4) · ai-agents (4) · agents (4) · mcp (4) · claude (3)
 
-**Top languages:** JavaScript (29) · TypeScript (20) · Python (7) · CSS (3) · HTML (3)
+**Top languages:** JavaScript (29) · TypeScript (21) · Python (7) · CSS (3) · HTML (3)
 <!-- PATTERNS:END -->
 
 ### 2026-12-15
@@ -52,3 +52,9 @@ repos, plus patterns in topics and languages.
 - **[nexu-io/motion-anything](https://github.com/nexu-io/motion-anything)** · GitHub stars · ★ 1,194 · starred 2026-12-17 · JavaScript
 
   > ✨ The agentic motion layer, an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation.
+
+### 2026-12-21
+
+- **[dicebear/dicebear](https://github.com/dicebear/dicebear)** · GitHub stars · ★ 10,322 · starred 2026-12-20 · TypeScript
+
+  > DiceBear is an avatar library for designers and developers. 🌍
