@@ -101,3 +101,7 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows](https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/)** · skills/agents/workflows
 
   > Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral…
+
+### 2026-12-22
+
+- **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)** · skills/agents/workflows

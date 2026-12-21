@@ -3,9 +3,9 @@
     "Anil-matcha/Open-Generative-AI": {
       "description": "Uncensored AI Image & Video Generator, Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
-      "pushed_at": "2026-12-20T08:29:16Z",
+      "pushed_at": "2026-12-21T15:32:11Z",
       "starred_at": "2026-07-14T21:37:33Z",
-      "stars": 39570,
+      "stars": 39690,
       "topics": [
         "ai-image-generation",
         "ai-video-generation",
@@ -33,7 +33,7 @@
     "DenverCoder1/DenverCoder1": {
       "description": "Jonah Lawrence's Profile README",
       "language": "",
-      "pushed_at": "2026-12-20T03:09:35Z",
+      "pushed_at": "2026-12-21T03:09:54Z",
       "starred_at": "2026-07-25T18:04:13Z",
       "stars": 750,
       "topics": [
@@ -53,9 +53,9 @@
     "EbookFoundation/free-programming-books": {
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "pushed_at": "2026-12-17T04:14:19Z",
+      "pushed_at": "2026-12-21T18:16:00Z",
       "starred_at": "2026-09-01T16:11:15Z",
-      "stars": 404034,
+      "stars": 404101,
       "topics": [
         "books",
         "education",
@@ -97,7 +97,7 @@
       "language": "Swift",
       "pushed_at": "2026-05-16T13:55:52Z",
       "starred_at": "2021-02-04T00:57:28Z",
-      "stars": 21362,
+      "stars": 21363,
       "topics": [],
       "url": "https://github.com/JohnCoates/Aerial"
     },
@@ -106,7 +106,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-12-16T17:28:39Z",
       "starred_at": "2018-01-03T06:57:12Z",
-      "stars": 1851,
+      "stars": 1850,
       "topics": [
         "angular",
         "angular-x",
@@ -183,9 +183,9 @@
     "Shubhamsaboo/awesome-llm-apps": {
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
-      "pushed_at": "2026-12-20T06:03:36Z",
+      "pushed_at": "2026-12-21T08:21:56Z",
       "starred_at": "2026-09-26T20:10:01Z",
-      "stars": 148684,
+      "stars": 148800,
       "topics": [
         "agents",
         "llms",
@@ -197,9 +197,9 @@
     "Significant-Gravitas/AutoGPT": {
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "language": "Python",
-      "pushed_at": "2026-12-20T19:01:29Z",
+      "pushed_at": "2026-12-21T21:46:47Z",
       "starred_at": "2026-05-17T22:47:18Z",
-      "stars": 188647,
+      "stars": 188665,
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -229,7 +229,7 @@
       "language": "Rust",
       "pushed_at": "2026-12-19T12:20:03Z",
       "starred_at": "2026-05-17T17:01:52Z",
-      "stars": 57933,
+      "stars": 57999,
       "topics": [
         "acp",
         "ai",
@@ -243,7 +243,7 @@
       "language": "Python",
       "pushed_at": "2026-12-01T19:12:31Z",
       "starred_at": "2026-06-30T15:56:40Z",
-      "stars": 4948,
+      "stars": 4949,
       "topics": [
         "agents",
         "ai",
@@ -267,7 +267,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-12-04T17:31:06Z",
       "starred_at": "2018-08-10T21:43:04Z",
-      "stars": 35336,
+      "stars": 35334,
       "topics": [
         "fullpage",
         "fullscreen",
@@ -289,7 +289,7 @@
       "language": "",
       "pushed_at": "2026-12-20T13:57:17Z",
       "starred_at": "2026-09-04T16:51:56Z",
-      "stars": 348124,
+      "stars": 348526,
       "topics": [
         "awesome",
         "awesome-list",
@@ -325,7 +325,7 @@
       "language": "JavaScript",
       "pushed_at": "2024-02-11T20:41:20Z",
       "starred_at": "2018-02-21T17:19:15Z",
-      "stars": 7495,
+      "stars": 7497,
       "topics": [],
       "url": "https://github.com/blasten/turn.js"
     },
@@ -361,9 +361,9 @@
     "carbon-app/carbon": {
       "description": ":black_heart: Create and share beautiful images of your source code",
       "language": "JavaScript",
-      "pushed_at": "2026-12-06T19:54:17Z",
+      "pushed_at": "2026-12-21T18:34:52Z",
       "starred_at": "2020-09-01T02:35:28Z",
-      "stars": 36161,
+      "stars": 36164,
       "topics": [
         "beautiful",
         "carbon",
@@ -380,7 +380,7 @@
     "cbuijs/oisd": {
       "description": "Optimized version of OISD BlockLists",
       "language": "",
-      "pushed_at": "2026-12-20T00:20:34Z",
+      "pushed_at": "2026-12-21T00:16:29Z",
       "starred_at": "2025-02-18T14:55:20Z",
       "stars": 145,
       "topics": [
@@ -393,7 +393,7 @@
     "cobanov/awesome-jev": {
       "description": "A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.",
       "language": "",
-      "pushed_at": "2026-12-15T12:23:24Z",
+      "pushed_at": "2026-12-21T08:48:22Z",
       "starred_at": "2026-10-12T19:36:17Z",
       "stars": 605,
       "topics": [
@@ -433,9 +433,9 @@
     "dicebear/dicebear": {
       "description": "DiceBear is an avatar library for designers and developers. \ud83c\udf0d",
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T18:48:33Z",
+      "pushed_at": "2026-12-21T17:47:50Z",
       "starred_at": "2026-12-20T19:04:30Z",
-      "stars": 10322,
+      "stars": 10330,
       "topics": [
         "api",
         "avataaars",
@@ -467,7 +467,7 @@
       "language": "Python",
       "pushed_at": "2026-09-15T01:10:09Z",
       "starred_at": "2026-09-01T16:13:59Z",
-      "stars": 380888,
+      "stars": 380988,
       "topics": [
         "design",
         "design-patterns",
@@ -592,7 +592,7 @@
       "language": "JavaScript",
       "pushed_at": "2022-11-18T05:01:47Z",
       "starred_at": "2017-05-16T21:41:56Z",
-      "stars": 10291,
+      "stars": 10292,
       "topics": [],
       "url": "https://github.com/imakewebthings/waypoints"
     },
@@ -619,7 +619,7 @@
       "language": "",
       "pushed_at": "2026-06-02T19:41:38Z",
       "starred_at": "2025-04-14T01:05:25Z",
-      "stars": 11522,
+      "stars": 11523,
       "topics": [],
       "url": "https://github.com/jlevy/og-equity-compensation"
     },
@@ -628,7 +628,7 @@
       "language": "",
       "pushed_at": "2026-11-07T16:03:02Z",
       "starred_at": "2026-09-04T16:51:06Z",
-      "stars": 365899,
+      "stars": 365927,
       "topics": [
         "algorithm",
         "algorithms",
@@ -682,7 +682,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-05-29T21:41:23Z",
       "starred_at": "2021-02-23T17:55:52Z",
-      "stars": 17556,
+      "stars": 17560,
       "topics": [
         "automated",
         "automation",
@@ -735,7 +735,7 @@
       "language": "JavaScript",
       "pushed_at": "2022-07-06T22:16:59Z",
       "starred_at": "2017-10-10T22:33:07Z",
-      "stars": 15511,
+      "stars": 15512,
       "topics": [],
       "url": "https://github.com/maxwellito/vivus"
     },
@@ -744,7 +744,7 @@
       "language": "TypeScript",
       "pushed_at": "2024-08-03T00:38:07Z",
       "starred_at": "2024-12-09T17:07:37Z",
-      "stars": 33287,
+      "stars": 33288,
       "topics": [],
       "url": "https://github.com/mckaywrigley/chatbot-ui"
     },
@@ -762,7 +762,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-12-12T07:36:43Z",
       "starred_at": "2026-05-18T00:34:56Z",
-      "stars": 19496,
+      "stars": 19504,
       "topics": [
         "chatgpt",
         "deep-learning",
@@ -789,9 +789,9 @@
     "n8n-io/n8n": {
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T19:23:34Z",
+      "pushed_at": "2026-12-21T22:34:34Z",
       "starred_at": "2026-06-30T15:56:43Z",
-      "stars": 214778,
+      "stars": 214877,
       "topics": [
         "ai",
         "apis",
@@ -821,7 +821,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-11-17T06:21:31Z",
       "starred_at": "2026-12-17T22:55:05Z",
-      "stars": 1196,
+      "stars": 1201,
       "topics": [
         "ai-agent",
         "animation",
@@ -839,7 +839,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-11-14T15:25:19Z",
       "starred_at": "2019-03-12T01:17:34Z",
-      "stars": 27394,
+      "stars": 27395,
       "topics": [
         "feature-introductions",
         "overlay",
@@ -892,7 +892,7 @@
       "language": "TypeScript",
       "pushed_at": "2025-10-28T10:27:15Z",
       "starred_at": "2020-10-12T01:25:09Z",
-      "stars": 24509,
+      "stars": 24508,
       "topics": [
         "gatsby",
         "generator",
@@ -909,7 +909,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-12-11T10:34:10Z",
       "starred_at": "2020-07-14T17:32:46Z",
-      "stars": 12700,
+      "stars": 12701,
       "topics": [
         "icons",
         "react",
@@ -920,9 +920,9 @@
     "rohitg00/agentmemory": {
       "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T19:18:18Z",
+      "pushed_at": "2026-12-21T20:47:16Z",
       "starred_at": "2026-09-24T17:54:31Z",
-      "stars": 31029,
+      "stars": 31040,
       "topics": [
         "agentmemory",
         "agents",
@@ -959,7 +959,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-12-01T05:37:53Z",
       "starred_at": "2019-02-18T21:16:17Z",
-      "stars": 29954,
+      "stars": 29955,
       "topics": [
         "deprecated",
         "html5-video",
@@ -976,7 +976,7 @@
       "language": "",
       "pushed_at": "2026-09-02T02:10:47Z",
       "starred_at": "2026-03-09T21:27:07Z",
-      "stars": 555764,
+      "stars": 556368,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1039,7 +1039,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-06-29T04:55:32Z",
       "starred_at": "2026-06-29T19:35:07Z",
-      "stars": 7726,
+      "stars": 7730,
       "topics": [],
       "url": "https://github.com/superdesigndev/superdesign"
     },
@@ -1088,9 +1088,9 @@
     "theothernt/AerialViews": {
       "description": "A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.",
       "language": "Kotlin",
-      "pushed_at": "2026-12-20T14:21:36Z",
+      "pushed_at": "2026-12-21T20:13:01Z",
       "starred_at": "2024-09-26T16:25:45Z",
-      "stars": 1265,
+      "stars": 1267,
       "topics": [
         "android",
         "android-tv",
@@ -1132,7 +1132,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-07-26T02:43:08Z",
       "starred_at": "2026-09-04T16:53:43Z",
-      "stars": 196761,
+      "stars": 196760,
       "topics": [
         "algorithm",
         "algorithms",
@@ -1150,7 +1150,7 @@
       "language": "TypeScript",
       "pushed_at": "2026-10-16T17:57:58Z",
       "starred_at": "2020-05-01T21:57:14Z",
-      "stars": 32502,
+      "stars": 32499,
       "topics": [
         "cache",
         "data",
@@ -1173,7 +1173,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-12-19T10:02:17Z",
       "starred_at": "2017-09-26T01:17:03Z",
-      "stars": 7849,
+      "stars": 7848,
       "topics": [
         "hacktoberfest",
         "iframes",
@@ -1201,9 +1201,9 @@
     "withastro/astro": {
       "description": "The web framework for content-driven websites.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T16:52:55Z",
+      "pushed_at": "2026-12-21T21:26:08Z",
       "starred_at": "2021-07-15T23:14:03Z",
-      "stars": 64758,
+      "stars": 64787,
       "topics": [
         "astro",
         "blog",
@@ -1220,6 +1220,6 @@
       "url": "https://github.com/withastro/astro"
     }
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "username": "iamsainikhil"
 }

@@ -98,3 +98,25 @@ newest last, deduped by URL.
 - **[Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)** · models
 
   > Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
+
+### 2026-12-22
+
+- **[GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)** · models
+
+  > In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard…
+
+- **[Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/)** · models
+
+  > Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the…
+
+- **[OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)** · models
+
+  > OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some…
+
+- **[OpenAI's GPT-Ada solves a research problem that stumped an expert for years](https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/)** · models
+
+  > OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for…
+
+- **[New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)** · models
+
+  > New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the…

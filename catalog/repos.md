@@ -222,3 +222,37 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[morel-ai-lab/morel-flash](https://github.com/morel-ai-lab/morel-flash)** · repos
 
   > Open linear-time language model research by MoreL AI / 墨理AI, delta-rule matrix memory + decay gating + half sliding-window attention.
+
+### 2026-12-22
+
+- **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** · repos
+
+  > All-in-one AI motion graphics & 3D studio toolkit, 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
+
+- **[qybaihe/skyphone](https://github.com/qybaihe/skyphone)** · repos
+
+  > Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…
+
+- **[Souravdey777/notchling](https://github.com/Souravdey777/notchling)** · repos
+
+  > Bob ⚫️ the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions,…
+
+- **[ftooling/fcode](https://github.com/ftooling/fcode)** · repos
+
+  > Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm
+
+- **[zhu-j-faceonlive/Chotu-TTS](https://github.com/zhu-j-faceonlive/Chotu-TTS)** · repos
+
+  > One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX +…
+
+- **[RNA4219/NemoSand](https://github.com/RNA4219/NemoSand)** · repos
+
+  > Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram ->…
+
+- **[appergb/Qwen4-8G-Turbo](https://github.com/appergb/Qwen4-8G-Turbo)** · repos
+
+  > ⚡ 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context · 99.80% Agent Prefix Cache · OpenAI-Compatible…
+
+- **[Naton1/printer](https://github.com/Naton1/printer)** · repos
+
+  > Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus…
