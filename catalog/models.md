@@ -120,3 +120,17 @@ newest last, deduped by URL.
 - **[New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)** · models
 
   > New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the…
+
+### 2026-12-23
+
+- **[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)** · models
+
+  > Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company…
+
+- **["Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help](https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/)** · models
+
+  > OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance,…
+
+- **[Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens](https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/)** · models
+
+  > Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just…

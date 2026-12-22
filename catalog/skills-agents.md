@@ -105,3 +105,9 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 ### 2026-12-22
 
 - **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)** · skills/agents/workflows
+
+### 2026-12-23
+
+- **[Anthropic says AI agents now handle roughly half of its AI research work](https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/)** · skills/agents/workflows
+
+  > New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped…

@@ -256,3 +256,41 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[Naton1/printer](https://github.com/Naton1/printer)** · repos
 
   > Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus…
+
+### 2026-12-23
+
+- **[khang99kl/orca](https://github.com/khang99kl/orca)** · repos
+
+  > orca: run a fleet of bots with your own subscription, Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile…
+
+- **[yyexee/dsh-go](https://github.com/yyexee/dsh-go)** · repos
+
+  > dsh-go: DeepSeek Harness in your pocket, run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin +…
+
+- **[bharinosha/t3code](https://github.com/bharinosha/t3code)** · repos
+
+  > t3code: control Claude Code / Codex from your phone or any computer, cloud terminal + scan-to-pair, take over a running session in 30…
+
+- **[biomklfasery/decepticon](https://github.com/biomklfasery/decepticon)** · repos
+
+  > decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph, planning, recon, verification and…
+
+- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** · repos
+
+  > A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending…
+
+- **[casoukmilert/strata](https://github.com/casoukmilert/strata)** · repos
+
+  > strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and…
+
+- **[yaojingang/AIChat](https://github.com/yaojingang/AIChat)** · repos
+
+  > AIChat, 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验
+
+- **[casoukmilert/ponytail](https://github.com/casoukmilert/ponytail)** · repos
+
+  > ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works…
+
+- **[OpenSourceAds/developer-spotlight](https://github.com/OpenSourceAds/developer-spotlight)** · repos
+
+  > Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts,…
