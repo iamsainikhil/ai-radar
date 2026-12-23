@@ -4,11 +4,11 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-**Public stars tracked:** 78 · **Last checked:** 2026-12-23
+**Public stars tracked:** 79 · **Last checked:** 2026-12-24
 
-**Top topics:** javascript (9) · ai (5) · react (5) · animation (4) · ai-agents (4) · agents (4) · mcp (4) · claude (3)
+**Top topics:** javascript (9) · ai (6) · agents (5) · react (5) · claude (4) · animation (4) · ai-agents (4) · mcp (4)
 
-**Top languages:** JavaScript (30) · TypeScript (21) · Python (6) · CSS (3) · HTML (3)
+**Top languages:** JavaScript (30) · TypeScript (22) · Python (6) · CSS (3) · HTML (3)
 <!-- PATTERNS:END -->
 
 ### 2026-12-15
@@ -58,3 +58,9 @@ repos, plus patterns in topics and languages.
 - **[dicebear/dicebear](https://github.com/dicebear/dicebear)** · GitHub stars · ★ 10,322 · starred 2026-12-20 · TypeScript
 
   > DiceBear is an avatar library for designers and developers. 🌍
+
+### 2026-12-24
+
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · GitHub stars · ★ 109,740 · starred 2026-12-22 · TypeScript
+
+  > The best way to control Claude Code, Codex and more from any computer or phone

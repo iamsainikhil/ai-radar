@@ -294,3 +294,33 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[OpenSourceAds/developer-spotlight](https://github.com/OpenSourceAds/developer-spotlight)** · repos
 
   > Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts,…
+
+### 2026-12-24
+
+- **[erfanzar/inferrax](https://github.com/erfanzar/inferrax)** · repos
+
+  > Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon, runs 95B MoE models in ~23 GiB RAM
+
+- **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** · repos
+
+  > Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check…
+
+- **[nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)** · repos
+
+  > Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)
+
+- **[quanliew28/baremetal.llm](https://github.com/quanliew28/baremetal.llm)** · repos
+
+  > We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight…
+
+- **[OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)** · repos
+
+  > Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.
+
+- **[ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse)** · repos
+
+  > 🐾 PawMuse (爪语), 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web
+
+- **[valvo2999/claude-jailbreak](https://github.com/valvo2999/claude-jailbreak)** · repos
+
+  > A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and…

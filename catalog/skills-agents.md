@@ -111,3 +111,21 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Anthropic says AI agents now handle roughly half of its AI research work](https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/)** · skills/agents/workflows
 
   > New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped…
+
+### 2026-12-24
+
+- **[Anthropic's "shadow company" of AI agents shows just how weird the future of work could get](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)** · skills/agents/workflows
+
+  > No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast…
+
+- **[Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/)** · skills/agents/workflows
+
+  > Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and…
+
+- **[Coding agents can pause their own work to rewrite the software that runs them](https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/)** · skills/agents/workflows
+
+  > With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world…
+
+- **[Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control, or maybe not](https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/)** · skills/agents/workflows
+
+  > Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million…
