@@ -140,3 +140,9 @@ newest last, deduped by URL.
 - **[Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses](https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/)** · models
 
   > Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits…
+
+### 2026-12-25
+
+- **[Gemini Helium for cyber is Google's latest AI model for cyber defense](https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)** · models
+
+  > Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it…

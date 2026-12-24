@@ -324,3 +324,41 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[valvo2999/claude-jailbreak](https://github.com/valvo2999/claude-jailbreak)** · repos
 
   > A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and…
+
+### 2026-12-25
+
+- **[yetone/alma](https://github.com/yetone/alma)** · repos
+
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+
+- **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** · repos
+
+  > LokoSpace AI Desktop, Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group…
+
+- **[zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)** · repos
+
+  > deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
+
+- **[Hajimi0721owo/HachiMic](https://github.com/Hajimi0721owo/HachiMic)** · repos
+
+  > 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice
+
+- **[bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)** · repos
+
+  > DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
+
+- **[hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia)** · repos
+
+  > GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
+
+- **[zernio-dev/madison](https://github.com/zernio-dev/madison)** · repos
+
+  > Madison is an open source AI agent for your Google and Meta ads
+
+- **[Mukicheung/SymHost](https://github.com/Mukicheung/SymHost)** · repos
+
+  > Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5…
+
+- **[manurueda/dardo](https://github.com/manurueda/dardo)** · repos
+
+  > Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a…

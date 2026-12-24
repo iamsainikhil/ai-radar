@@ -129,3 +129,13 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control, or maybe not](https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/)** · skills/agents/workflows
 
   > Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million…
+
+### 2026-12-25
+
+- **[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)** · skills/agents/workflows
+
+  > OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+
+- **[How Claude Code's creator Boris Cherny changed the way he works with his own tool](https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/)** · skills/agents/workflows
+
+  > Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work…
