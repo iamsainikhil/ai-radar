@@ -139,3 +139,13 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[How Claude Code's creator Boris Cherny changed the way he works with his own tool](https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/)** · skills/agents/workflows
 
   > Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work…
+
+### 2026-12-26
+
+- **[Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)** · skills/agents/workflows
+
+  > Nvidia's Nanolize team has open-sourced a code-to-video agent called "nano-code2video" that creates editable 3D scenes in Blender. A rally…
+
+- **[AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/)** · skills/agents/workflows
+
+  > Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the…

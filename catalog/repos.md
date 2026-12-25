@@ -362,3 +362,33 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[manurueda/dardo](https://github.com/manurueda/dardo)** · repos
 
   > Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a…
+
+### 2026-12-26
+
+- **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)** · repos
+
+  > Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD
+
+- **[pingdotgg/t3os](https://github.com/pingdotgg/t3os)** · repos
+
+  > An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+
+- **[danielwh2/dormer](https://github.com/danielwh2/dormer)** · repos
+
+  > A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
+
+- **[malhotradarya/chatdev](https://github.com/malhotradarya/chatdev)** · repos
+
+  > Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for…
+
+- **[masonzhou848/agno-agents](https://github.com/masonzhou848/agno-agents)** · repos
+
+  > Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management,…
+
+- **[Motionsites-AI/walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill)** · repos
+
+  > Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source…
+
+- **[cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator)** · repos
+
+  > AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附…

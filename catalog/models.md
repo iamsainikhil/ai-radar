@@ -146,3 +146,9 @@ newest last, deduped by URL.
 - **[Gemini Helium for cyber is Google's latest AI model for cyber defense](https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)** · models
 
   > Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it…
+
+### 2026-12-26
+
+- **[OpenAI explains how your personal data shapes what ChatGPT finds on the web](https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/)** · models
+
+  > ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search…
