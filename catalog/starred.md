@@ -4,7 +4,7 @@ Public stars checked daily for newly starred and recently updated
 repos, plus patterns in topics and languages.
 
 <!-- PATTERNS:START -->
-**Public stars tracked:** 79 · **Last checked:** 2026-12-26
+**Public stars tracked:** 79 · **Last checked:** 2026-12-27
 
 **Top topics:** javascript (9) · ai (6) · agents (5) · react (5) · claude (4) · animation (4) · ai-agents (4) · mcp (4)
 

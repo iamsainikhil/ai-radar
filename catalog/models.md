@@ -152,3 +152,21 @@ newest last, deduped by URL.
 - **[OpenAI explains how your personal data shapes what ChatGPT finds on the web](https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/)** · models
 
   > ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search…
+
+### 2026-12-27
+
+- **[Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)** · models
+
+  > Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than…
+
+- **[Don't push ChatGPT and other chatbots too hard on medical advice, study warns](https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/)** · models
+
+  > GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when…
+
+- **[Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/)** · models
+
+  > Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten…
+
+- **[Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less](https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/)** · models
+
+  > Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash…

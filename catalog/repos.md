@@ -392,3 +392,29 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator)** · repos
 
   > AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附…
+
+### 2026-12-27
+
+- **[Deploynet2003/agentops](https://github.com/Deploynet2003/agentops)** · repos
+
+  > Agentops; AI agent observability and evaluation platform; trace logging, session replay and regression test suites. ML engineers and AI…
+
+- **[Jennifersoft1/toolhouse-ai](https://github.com/Jennifersoft1/toolhouse-ai)** · repos
+
+  > Toolhouse AI; LLM agent platform for the Windows desktop; tool calling, workflow automation and multi-step task execution. Developers and…
+
+- **[Isabellaalekseev/reworkd](https://github.com/Isabellaalekseev/reworkd)** · repos
+
+  > Reworkd; AI agent platform for web data extraction; automated schema generation, structured scraping and batch crawl pipelines. Data teams…
+
+- **[oldfast1998/superagi](https://github.com/oldfast1998/superagi)** · repos
+
+  > Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.
+
+- **[khang99kl/antigravity-pojia](https://github.com/khang99kl/antigravity-pojia)** · repos
+
+  > Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
+
+- **[anycua/kalino](https://github.com/anycua/kalino)** · repos
+
+  > 🔥🔥 The open-source Skydive: talk to your computer and it acts in 1.5 s. A full-duplex voice agent for macOS and Linux, with ChatGPT,…
