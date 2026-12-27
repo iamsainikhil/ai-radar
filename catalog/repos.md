@@ -418,3 +418,37 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[anycua/kalino](https://github.com/anycua/kalino)** · repos
 
   > 🔥🔥 The open-source Skydive: talk to your computer and it acts in 1.5 s. A full-duplex voice agent for macOS and Linux, with ChatGPT,…
+
+### 2026-12-28
+
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** · repos
+
+  > A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+
+- **[putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai)** · repos
+
+  > Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation.…
+
+- **[adelcetin/openhands](https://github.com/adelcetin/openhands)** · repos
+
+  > Openhands; open-source AI coding agent for terminal and desktop workflows; sandboxed execution, repo-aware edits and multi-step task…
+
+- **[Eduartang/hyperbrowser](https://github.com/Eduartang/hyperbrowser)** · repos
+
+  > Hyperbrowser; cloud browser automation platform for web agents; headless browser sessions, CAPTCHA handling, proxy rotation. Developers…
+
+- **[repodebughub84/pydantic-ai](https://github.com/repodebughub84/pydantic-ai)** · repos
+
+  > Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.
+
+- **[CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1)** · repos
+
+  > Superintelligence 1: 72.9M SOTA frontier reasoning language model
+
+- **[AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive)** · repos
+
+  > Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task
+
+- **[Aaaaq-as/GrowMe](https://github.com/Aaaaq-as/GrowMe)** · repos
+
+  > An AI skill that grows with you. Learn from feedback, practice new skills, verify progress, and retain what works.

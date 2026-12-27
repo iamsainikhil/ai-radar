@@ -170,3 +170,17 @@ newest last, deduped by URL.
 - **[Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less](https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/)** · models
 
   > Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash…
+
+### 2026-12-28
+
+- **[Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption](https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/)** · models
+
+  > Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The…
+
+- **[AI models think GPT-6.2 Astra is hilarious, humans don't](https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/)** · models
+
+  > In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models…
+
+- **["Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/)** · models
+
+  > Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without…
