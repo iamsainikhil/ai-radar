@@ -452,3 +452,45 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[Aaaaq-as/GrowMe](https://github.com/Aaaaq-as/GrowMe)** · repos
 
   > An AI skill that grows with you. Learn from feedback, practice new skills, verify progress, and retain what works.
+
+### 2026-12-29
+
+- **[sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee)** · repos
+
+  > The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
+
+- **[Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll)** · repos
+
+  > Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and…
+
+- **[paipiange2/ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher)** · repos
+
+  > One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube…
+
+- **[alesha-pro/Tundra](https://github.com/alesha-pro/Tundra)** · repos
+
+  > Ampere-first LLM inference engine.
+
+- **[yyexee/fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia)** · repos
+
+  > 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。
+
+- **[Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood)** · repos
+
+  > llama.cpp, rebuilt in Blood, Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &…
+
+- **[divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson)** · repos
+
+  > Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent telemetry
+
+- **[justianbuilds/OpenPersonGS](https://github.com/justianbuilds/OpenPersonGS)** · repos
+
+  > Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat…
+
+- **[fastestdevalive/qotion](https://github.com/fastestdevalive/qotion)** · repos
+
+  > Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents
+
+- **[sommons-1589/headhunter-ai-job-search-agent](https://github.com/sommons-1589/headhunter-ai-job-search-agent)** · repos
+
+  > HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job…

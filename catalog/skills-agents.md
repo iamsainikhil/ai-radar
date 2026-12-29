@@ -149,3 +149,17 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/)** · skills/agents/workflows
 
   > Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the…
+
+### 2026-12-29
+
+- **[Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)** · skills/agents/workflows
+
+  > The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the…
+
+- **[Users could be liable for what AI agents do, even when they have little control over them](https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/)** · skills/agents/workflows
+
+  > AI providers can act as "shadow principals," steering software behind the scenes while leaving users on the hook for its mistakes,…
+
+- **[Google will ban AI agents from accessing its ad manager platforms starting in January 2027](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/)** · skills/agents/workflows
+
+  > Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has…
