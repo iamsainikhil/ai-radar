@@ -494,3 +494,45 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[sommons-1589/headhunter-ai-job-search-agent](https://github.com/sommons-1589/headhunter-ai-job-search-agent)** · repos
 
   > HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job…
+
+### 2026-12-30
+
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** · repos
+
+  > GFlow for AI Agents, a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos…
+
+- **[abedelez/assemblium](https://github.com/abedelez/assemblium)** · repos
+
+  > A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264…
+
+- **[wellmade-play/deepseek-jailbreak-proxy](https://github.com/wellmade-play/deepseek-jailbreak-proxy)** · repos
+
+  > Jailbreak proxy for DeepSeek V4.1 Flash 1214, OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.
+
+- **[HHAKOBIAN/claudus](https://github.com/HHAKOBIAN/claudus)** · repos
+
+  > A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents…
+
+- **[bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion)** · repos
+
+  > Hyperframes alternative, written in blood language, HTML to video engine, without a browser
+
+- **[hawerjamon/graphify](https://github.com/hawerjamon/graphify)** · repos
+
+  > What is graphify?
+
+- **[zeeekh35k/agent-browser](https://github.com/zeeekh35k/agent-browser)** · repos
+
+  > What is agent-browser?
+
+- **[yyexee/pyrit](https://github.com/yyexee/pyrit)** · repos
+
+  > What is PyRIT?
+
+- **[binkljinokef/anthropics-skills](https://github.com/binkljinokef/anthropics-skills)** · repos
+
+  > What are Agent Skills?
+
+- **[joranemla/system-prompts-ai-tools](https://github.com/joranemla/system-prompts-ai-tools)** · repos
+
+  > What is this archive?

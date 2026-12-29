@@ -184,3 +184,9 @@ newest last, deduped by URL.
 - **["Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/)** · models
 
   > Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without…
+
+### 2026-12-30
+
+- **[Hacker steals code from two of Google's Gemini AI models](https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/)** · models
+
+  > Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24…

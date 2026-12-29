@@ -163,3 +163,9 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[Google will ban AI agents from accessing its ad manager platforms starting in January 2027](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/)** · skills/agents/workflows
 
   > Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has…
+
+### 2026-12-30
+
+- **[AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest](https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/)** · skills/agents/workflows
+
+  > Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it…
