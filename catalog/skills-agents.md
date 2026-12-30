@@ -169,3 +169,9 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest](https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/)** · skills/agents/workflows
 
   > Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it…
+
+### 2026-12-31
+
+- **[When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/)** · skills/agents/workflows
+
+  > South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the…

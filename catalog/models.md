@@ -190,3 +190,13 @@ newest last, deduped by URL.
 - **[Hacker steals code from two of Google's Gemini AI models](https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/)** · models
 
   > Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24…
+
+### 2026-12-31
+
+- **[Bytedance launches SeedWorld, a "programmable world model" for creating interactive 4D worlds](https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/)** · models
+
+  > ByteDance is launching SeedWorld, a "programmable world model" that generates 4D worlds complete with physics, long-term memory, and…
+
+- **[Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits](https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/)** · models
+
+  > Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details…

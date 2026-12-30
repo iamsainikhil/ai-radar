@@ -536,3 +536,29 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[joranemla/system-prompts-ai-tools](https://github.com/joranemla/system-prompts-ai-tools)** · repos
 
   > What is this archive?
+
+### 2026-12-31
+
+- **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** · repos
+
+  > Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather…
+
+- **[colombo-77/Trapman](https://github.com/colombo-77/Trapman)** · repos
+
+  > Endless honeypot maze for AI attack agents
+
+- **[paipiange2/easygame](https://github.com/paipiange2/easygame)** · repos
+
+  > 拍片哥EasyGame（原 ai-minigame-publisher）, AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click…
+
+- **[raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright)** · repos
+
+  > Ultra-low-resource drop-in Playwright alternative built for AI Agents
+
+- **[Keven-Crick/hardwire](https://github.com/Keven-Crick/hardwire)** · repos
+
+  > Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes…
+
+- **[ZackO2o/XyzCode](https://github.com/ZackO2o/XyzCode)** · repos
+
+  > One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node), Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s…
