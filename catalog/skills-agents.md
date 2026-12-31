@@ -175,3 +175,7 @@ Auto-appended by `scripts/daily.py`; newest last, deduped by URL.
 - **[When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/)** · skills/agents/workflows
 
   > South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the…
+
+### 2027-01-01
+
+- **[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)** · skills/agents/workflows

@@ -562,3 +562,29 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[ZackO2o/XyzCode](https://github.com/ZackO2o/XyzCode)** · repos
 
   > One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node), Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s…
+
+### 2027-01-01
+
+- **[xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md)** · repos
+
+  > LOG IN, TURN ON, FREAK OUT
+
+- **[toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide)** · repos
+
+  > A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.
+
+- **[KinGao294/voicedive](https://github.com/KinGao294/voicedive)** · repos
+
+  > 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI +…
+
+- **[PRoX2011/PRoX-AI](https://github.com/PRoX2011/PRoX-AI)** · repos
+
+  > Training and inference codebase for small LLMs trained from scratch
+
+- **[elsyegvirre/claw-shield](https://github.com/elsyegvirre/claw-shield)** · repos
+
+  > Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
+
+- **[Zenshi-dev/zenshi](https://github.com/Zenshi-dev/zenshi)** · repos
+
+  > Desktop coding agent, multi-provider API router with key failover, multi-agent Swarm, and Rust sandbox for Windows, macOS, and Linux.

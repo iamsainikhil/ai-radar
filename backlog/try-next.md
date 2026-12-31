@@ -80,3 +80,7 @@ Tick items off as you try them; the agent only appends, never removes.
 - [ ] **[colombo-77/Trapman](https://github.com/colombo-77/Trapman)** · Endless honeypot maze for AI attack agents (added 2026-12-31)
 - [ ] **[paipiange2/easygame](https://github.com/paipiange2/easygame)** · 拍片哥EasyGame（原 ai-minigame-publisher）, AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17… (added 2026-12-31)
 - [ ] **[When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/)** · South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people… (added 2026-12-31)
+- [ ] **[xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md)** · LOG IN, TURN ON, FREAK OUT (added 2027-01-01)
+- [ ] **[toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide)** · A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. (added 2027-01-01)
+- [ ] **[KinGao294/voicedive](https://github.com/KinGao294/voicedive)** · 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for… (added 2027-01-01)
+- [ ] **[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)** ·  (added 2027-01-01)
