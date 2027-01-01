@@ -60,9 +60,9 @@ keyless.
 <!-- GENERATED:START -->
 | Stat | Value |
 |---|---|
-| **Latest digest** | [2027-01-01](digests/2027/01/2027-01-01.md) |
-| **Total digests** | 19 |
-| **Catalogued** | 139 repos · 39 skills/agents · 47 models · 3 apps/tools · 6 awesome lists |
+| **Latest digest** | [2027-01-02](digests/2027/01/2027-01-02.md) |
+| **Total digests** | 20 |
+| **Catalogued** | 149 repos · 39 skills/agents · 47 models · 3 apps/tools · 7 awesome lists |
 | **Starred repos tracked** | 79 (see [catalog/starred.md](catalog/starred.md)) |
 | **Following tracked** | 1 accounts |
 | **Browse** | [repos](catalog/repos.md) · [awesome lists](catalog/awesome.md) · [skills & agents](catalog/skills-agents.md) · [models](catalog/models.md) · [apps & tools](catalog/apps-tools.md) · [starred](catalog/starred.md) · [following](catalog/following.md) · [try-next backlog](backlog/try-next.md) |

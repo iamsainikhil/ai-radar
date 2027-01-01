@@ -588,3 +588,45 @@ Trending GitHub repos for agents, LLMs and AI tooling. Auto-appended by
 - **[Zenshi-dev/zenshi](https://github.com/Zenshi-dev/zenshi)** · repos
 
   > Desktop coding agent, multi-provider API router with key failover, multi-agent Swarm, and Rust sandbox for Windows, macOS, and Linux.
+
+### 2027-01-02
+
+- **[sunmodza/picgrep](https://github.com/sunmodza/picgrep)** · repos
+
+  > Grep for local images in Rust, search by objects, layout, OCR & CLIP for terminals and AI agents.
+
+- **[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree)** · repos
+
+  > AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
+
+- **[melonlee/NeoHub](https://github.com/melonlee/NeoHub)** · repos
+
+  > A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and…
+
+- **[wenfengwang/paddock](https://github.com/wenfengwang/paddock)** · repos
+
+  > #1 open-source platform for building self-improving, always-on agents at scale.
+
+- **[Aero-by-AI/demiurge](https://github.com/Aero-by-AI/demiurge)** · repos
+
+  > Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the…
+
+- **[okej44130-a11y/Desktop-AI-Pet-PC](https://github.com/okej44130-a11y/Desktop-AI-Pet-PC)** · repos
+
+  > AI Desktop Pet is an interactive Windows companion featuring animated Live2D characters, voice conversations, persistent memory, and…
+
+- **[iamNCJ/MatDuet](https://github.com/iamNCJ/MatDuet)** · repos
+
+  > Official Code Release for [ICLR 2027] MatDuet: Agentic Procedural Material Extraction from Generative Video Models
+
+- **[ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood)** · repos
+
+  > Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast…
+
+- **[duozokker/hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood)** · repos
+
+  > Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.
+
+- **[DanielOu1208/ocb](https://github.com/DanielOu1208/ocb)** · repos
+
+  > OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.

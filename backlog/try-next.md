@@ -84,3 +84,6 @@ Tick items off as you try them; the agent only appends, never removes.
 - [ ] **[toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide)** · A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. (added 2027-01-01)
 - [ ] **[KinGao294/voicedive](https://github.com/KinGao294/voicedive)** · 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for… (added 2027-01-01)
 - [ ] **[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)** ·  (added 2027-01-01)
+- [ ] **[sunmodza/picgrep](https://github.com/sunmodza/picgrep)** · Grep for local images in Rust, search by objects, layout, OCR & CLIP for terminals and AI agents. (added 2027-01-02)
+- [ ] **[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree)** · AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI. (added 2027-01-02)
+- [ ] **[melonlee/NeoHub](https://github.com/melonlee/NeoHub)** · A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building. (added 2027-01-02)

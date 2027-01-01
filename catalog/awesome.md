@@ -30,3 +30,9 @@ by `scripts/daily.py`; newest last, deduped by URL.
 - **[NHTanvir/awesome-ai-dev-tools](https://github.com/NHTanvir/awesome-ai-dev-tools)** · awesome list
 
   > awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
+
+### 2027-01-02
+
+- **[7shdcd77cb-ship-it/awesome-free-ai-apis](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis)** · awesome list
+
+  > 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with…
